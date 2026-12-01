@@ -110,8 +110,8 @@ export default function ExhibitionPage() {
 
         {/* Description */}
         <section className={BOX}>
-          <h2 className={`${EYEBROW} mb-6`}>Description</h2>
-          <div className="max-w-3xl space-y-6">
+          <div className="max-w-3xl mx-auto space-y-6">
+            <h2 className={EYEBROW}>Description</h2>
             {exhibition.description.map((paragraph, i) => (
               <p key={i} className="text-sm md:text-base font-light leading-relaxed text-cosmic-cream/90">
                 {paragraph}
@@ -137,7 +137,7 @@ export default function ExhibitionPage() {
               {work.poster && (
                 <Poster src={work.poster} alt={`${work.title} poster`} className="w-full max-w-[200px]" />
               )}
-              <div>
+              <div className={work.poster ? '' : 'max-w-3xl mx-auto'}>
                 <p className="text-[10px] uppercase tracking-[0.2em] text-cosmic-sage font-semibold">
                   {work.medium}
                 </p>
@@ -145,7 +145,7 @@ export default function ExhibitionPage() {
                   {work.title}
                 </h3>
                 <p className="font-serif italic text-lg text-cosmic-cream mt-1">{work.artist}</p>
-                <p className="text-sm md:text-base font-light leading-relaxed text-cosmic-cream/90 mt-5 max-w-3xl">
+                <p className="text-sm md:text-base font-light leading-relaxed text-cosmic-cream/90 mt-5">
                   {work.description}
                 </p>
               </div>
