@@ -7,10 +7,12 @@ import { useEffect, useState } from 'react';
  */
 
 const LECTURE_PREFIX = '#/lecture/';
+export const EXHIBITION_HREF = '#/exhibition';
 
-export type Route = { kind: 'home' } | { kind: 'lecture'; id: string };
+export type Route = { kind: 'home' } | { kind: 'lecture'; id: string } | { kind: 'exhibition' };
 
 export function parseRoute(hash: string): Route {
+  if (hash === EXHIBITION_HREF) return { kind: 'exhibition' };
   if (hash.startsWith(LECTURE_PREFIX)) {
     const id = decodeURIComponent(hash.slice(LECTURE_PREFIX.length));
     if (id) return { kind: 'lecture', id };

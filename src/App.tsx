@@ -5,8 +5,9 @@ import ScheduleSection from './components/ScheduleSection';
 import ParticipateSection from './components/ParticipateSection';
 import LectureDetail from './components/LectureDetail';
 import Motif from './components/Motif';
+import ExhibitionPage from './components/ExhibitionPage';
 import { getLectureById, LECTURE_PAGES_ENABLED } from './data/lectures';
-import { useRoute } from './routing';
+import { EXHIBITION_HREF, useRoute } from './routing';
 
 const NAV = [
   { id: 'about-section', label: 'About' },
@@ -27,6 +28,8 @@ export default function App() {
     const lecture = getLectureById(route.id);
     if (lecture) return <LectureDetail lecture={lecture} />;
   }
+
+  if (route.kind === 'exhibition') return <ExhibitionPage />;
 
   return (
     <div className="relative min-h-screen bg-clay-700 text-sand-100 selection:bg-sand-100/20 selection:text-white">
@@ -53,6 +56,9 @@ export default function App() {
                   {item.label}
                 </button>
               ))}
+              <a href={EXHIBITION_HREF} className="normal-case hover:text-sand-50 transition">
+                Exhibition
+              </a>
             </nav>
           </div>
         </header>

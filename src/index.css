@@ -20,6 +20,23 @@
   --color-sand-300: #c6a795;
   --color-sand-400: #ad8a77;
   --color-sand-500: #8f6d5c;
+
+  /* Cosmic Gaming exhibition poster: yellow boxes and plum type on sage */
+  --color-cosmic-sage: #9daa8f;
+  --color-cosmic-yellow: #f7ee86;
+  --color-cosmic-plum: #5e375b;
+  --color-cosmic-ink: #3f2340;  /* Dark mode of the same poster */
+  --color-cosmic-night: #1b2218;
+  --color-cosmic-panel: #2c1a2b;
+  --color-cosmic-cream: #efe9c6;
+}
+
+/* The poster's halftone print texture, faded out toward the reading column. */
+.cosmic-halftone {
+  background-image: radial-gradient(circle, rgba(157, 170, 143, 0.28) 1.3px, transparent 1.8px);
+  background-size: 11px 11px;
+  -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 30%, transparent 70%, #000 100%);
+  mask-image: linear-gradient(to right, #000 0%, transparent 30%, transparent 70%, #000 100%);
 }
 
 html, body {
