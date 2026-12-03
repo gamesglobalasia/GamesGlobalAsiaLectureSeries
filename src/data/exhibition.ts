@@ -1,5 +1,5 @@
-import glitchPoster from './posters/cosmic-gaming-glitch.jpg';
-import gridPoster from './posters/cosmic-gaming-grid.jpg';
+import poster1 from './posters/PopUp_Poster1.png';
+import poster4 from './posters/PopUp_Poster4.png';
 
 /**
  * Content for the Cosmic Gaming pop-up exhibition page (#/exhibition).
@@ -42,7 +42,7 @@ export const exhibition: Exhibition = {
   description: [
     'Is it possible to reorient oneself to planetary thinking through games? Inspired by liubo, an ancient Chinese board game popular during the Han Dynasty (202 BCE–220 CE), we bring together projects to envision games as a planetary medium through which we playfully embody cosmic processes.',
     'Scholars have found that liubo was closely associated with divination, including predicting fortunes in everyday life, invoking the power of immortality, wishing for longevity, and bestowing auspiciousness. Playing games like liubo is more than a form of leisure or entertainment; it offers a generative way of engaging with everyday life by connecting games, life, and the cosmos through gameplay.',
-    'This idea of cosmic entanglement in liubo resonates with Kara Stone’s Ritual of the Moon, which explores loneliness and healing in a lunar cycle, and Wendi Yan’s The Inner Carbon Classic, which invites players to connect the human body with the Earth’s carbon cycles through the Daoist “Chart of Inner Landscape.” Both video games engage with alternative cosmic cycles through gameplay, extending one’s experience with cosmic ritual beyond individual acts of play.',
+    'This idea of cosmic entanglement in liubo resonates with Kara Stone’s Ritual of the Moon, which explores loneliness and healing in a lunar cycle, and Wendi Yan and Xie Yi’s The Inner Carbon Classic, which invites players to connect the human body with the Earth’s carbon cycles through the Daoist “Chart of Inner Landscape.” Both video games engage with alternative cosmic cycles through gameplay, extending one’s experience with cosmic ritual beyond individual acts of play.',
     'This pop-up exhibition builds on the ongoing Games and Global Asia lecture series, which seeks to foreground Asian traditions of play and games, not as a geographical space, but as a nexus of communities, traditions, religions, cultures, and technologies. Inspired by the use of liubo as a game, divinatory instrument, and cosmic map, we have used this object as a conceptual thread, weaving together different curated works that invite us to inhabit planetary and cosmic spaces playfully. By thinking playfully and playing thoughtfully, these games can help us collectively reimagine what it means to live in the present.',
   ],
   date: 'December 9th, 2026',
@@ -55,7 +55,7 @@ export const exhibition: Exhibition = {
   curators: 'Haoran Chang & Samuel Pizelo',
   support:
     'As part of the Games and Global Asia lecture series, this event is supported by the ICCIT SimLab at the University of Toronto, Mississauga, the York Centre for Asian Research (YCAR), the Centre for Culture and Technology (CCT), and the UTM Department of English and Drama.',
-  posters: [glitchPoster, gridPoster],
+  posters: [poster1, poster4],
   works: [
     {
       id: 'ritual-of-the-moon',
@@ -68,7 +68,7 @@ export const exhibition: Exhibition = {
     {
       id: 'inner-carbon-classic',
       title: 'The Inner Carbon Classic (ICC)',
-      artist: 'Wendi Yan',
+      artist: 'Wendi Yan & Xie Yi',
       medium: 'Videogame',
       description:
         'The Inner Carbon Classic (ICC) is a 3D game about aligning human breath with the planetary circulation of carbon. Infusing modern climate biotechnology concepts with Daoist ecological philosophy, the game takes a speculative approach to reimagine Daoist inner alchemy as a somatic exercise for Earth. Inspired by the visualization diagram, “Chart of Inner Landscape,” ICC sets the players in an alternative science fiction universe, in which the player becomes a ball of Daoist breath, on a mission to restore Earth’s circulation of carbon — the carbon cycles.',
