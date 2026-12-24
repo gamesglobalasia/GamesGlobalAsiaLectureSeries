@@ -90,7 +90,7 @@ export const lectures: Lecture[] = [
       bio: 'Yichen Rao is Assistant Professor of Cultural Anthropology at Utrecht University and China AI Lead at the Inclusive AI Lab. He combines anthropology, media studies, and STS to examine how digital technologies and capitalist models shape subjectivities in global China. He has published widely on topics of fin-tech, gaming addiction, digital infrastructure, scams, and AI. He has recently been awarded an ERC Starting Grant to examine the global impact of Chinese AI ecosystems and e-commerce platforms and their role in reconfiguring contemporary capitalism. He also serves as a council member of Society of Social Studies of Science (4S) and Sci-Tech Asia research network. ',
       time: '11am - 12pm EDT',
       location: 'Online',
-      videoUrl: 'https://www.youtube.com/watch?v=X_oDqUZf0zQ&list=PLZ5Qg5euYTRk&index=4',
+      videoUrl: 'https://www.youtube.com/watch?v=X_oDqUZf0zQ&t=15s',
     },
   },
   {
@@ -110,7 +110,7 @@ export const lectures: Lecture[] = [
       bio: 'Mayshu (Meixu) Zhan is a PhD candidate in the Program in Modern Thought and Literature at Stanford University, with minors in Computer Science and Communication, and a Graduate Certificate in Science, Technology, and Society. Her research bridges digital game studies, gender studies, and Chinese cultural studies. Through community-driven methods, she examines how gender and power operate in digital culture, with particular attention to algorithmic bias and platform governance. As an amateur game designer, she uses critical design and interactive media to explore themes such as reproductive rights and gun violence. Her work has appeared in Game Studies, ROMchip, and Platypus and is forthcoming in Feminist Media Studies and Asian Popular Culture and the Gothic (Routledge Advances in Popular Culture Studies series)',
       time: '1pm - 2pm EST, 10am - 11am PDT',
       location: 'Online',
-      videoUrl: 'https://www.youtube.com/watch?v=0tPPR9fIgpg&list=PLZ5Qg5euYTRk&index=2',
+      videoUrl: 'https://www.youtube.com/watch?v=0tPPR9fIgpg&t=13s',
     },
   },
   {
@@ -128,7 +128,7 @@ export const lectures: Lecture[] = [
       bio: 'Dino Ge Zhang is an Associate Professor in digital culture at the University of Bergen. His research focuses on socio-technics, aesthetics, and affective ecologies of the Sinophone internet. He is the founding editor of the Bureau of Low Theory, a web database dedicated to internet culture and underground theory from China. More of his work can be found at his website: zdi.no',
       time: '11am - 12pm EST, 5pm - 6pm CET',
       location: 'Online',
-      videoUrl: 'https://www.youtube.com/watch?v=y6J6Tq0ov7I&list=PLZ5Qg5euYTRk&index=3',
+      videoUrl: 'https://www.youtube.com/watch?v=y6J6Tq0ov7I',
     },
   },
   {
