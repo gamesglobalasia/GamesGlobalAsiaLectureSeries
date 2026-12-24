@@ -6,6 +6,49 @@ import { goHomeToSchedule } from '../routing';
 import { initials } from './ScheduleSection';
 import Motif from './Motif';
 
+/** Parse a YouTube time value ("15", "15s", "1m30s", "1h2m3s") into seconds. */
+function parseYouTubeTime(t: string): number {
+  if (/^\d+$/.test(t)) return Number(t);
+  const m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/);
+  if (!m) return 0;
+  return Number(m[1] ?? 0) * 3600 + Number(m[2] ?? 0) * 60 + Number(m[3] ?? 0);
+}
+
+/**
+ * Turn an ordinary YouTube link (watch?v=, youtu.be/, shorts/, live/) into an
+ * embeddable one, carrying over the start time and playlist. YouTube refuses to
+ * load watch pages inside an iframe. Anything else (embed links, Vimeo players)
+ * is returned unchanged.
+ */
+export function toEmbedUrl(raw: string): string {
+  let url: URL;
+  try {
+    url = new URL(raw);
+  } catch {
+    return raw;
+  }
+  const host = url.hostname.replace(/^(www\.|m\.)/, '');
+  let id: string | null = null;
+  if (host === 'youtu.be') {
+    id = url.pathname.slice(1).split('/')[0] || null;
+  } else if (host === 'youtube.com') {
+    if (url.pathname === '/watch') id = url.searchParams.get('v');
+    else {
+      const m = url.pathname.match(/^\/(?:shorts|live)\/([^/]+)/);
+      if (m) id = m[1];
+    }
+  }
+  if (!id) return raw;
+
+  const embed = new URL(`https://www.youtube.com/embed/${id}`);
+  const t = url.searchParams.get('t') ?? url.searchParams.get('start');
+  const start = t ? parseYouTubeTime(t) : 0;
+  if (start > 0) embed.searchParams.set('start', String(start));
+  const list = url.searchParams.get('list');
+  if (list) embed.searchParams.set('list', list);
+  return embed.toString();
+}
+
 function MetaRow({ icon: Icon, label, value }: { icon: typeof Clock; label: string; value: string }) {
   return (
     <div className="flex gap-3">
@@ -132,7 +175,7 @@ export default function LectureDetail({ lecture }: { lecture: Lecture }) {
             </h3>
             <div className="relative w-full aspect-video border border-sand-100/15 bg-clay-900 overflow-hidden">
               <iframe
-                src={detail.videoUrl}
+                src={toEmbedUrl(detail.videoUrl)}
                 title={`${lecture.name} — ${detail.title}`}
                 className="absolute inset-0 w-full h-full"
                 allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

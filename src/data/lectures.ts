@@ -33,8 +33,10 @@ export interface LectureDetail {
   /** Presentation location, e.g. "Online". */
   location: string;
   /**
-   * Optional video documentation. Use an *embed* URL, e.g.
-   * "https://www.youtube.com/embed/VIDEO_ID" or "https://player.vimeo.com/video/ID".
+   * Optional video documentation. A normal YouTube link works
+   * ("https://www.youtube.com/watch?v=VIDEO_ID&t=15s", "https://youtu.be/VIDEO_ID");
+   * it is converted to an embed link automatically, keeping the start time.
+   * Other players need an embed URL, e.g. "https://player.vimeo.com/video/ID".
    * Leave it out entirely and the video block is not rendered at all.
    */
   videoUrl?: string;
