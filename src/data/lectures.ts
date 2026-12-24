@@ -90,7 +90,7 @@ export const lectures: Lecture[] = [
       bio: 'Yichen Rao is Assistant Professor of Cultural Anthropology at Utrecht University and China AI Lead at the Inclusive AI Lab. He combines anthropology, media studies, and STS to examine how digital technologies and capitalist models shape subjectivities in global China. He has published widely on topics of fin-tech, gaming addiction, digital infrastructure, scams, and AI. He has recently been awarded an ERC Starting Grant to examine the global impact of Chinese AI ecosystems and e-commerce platforms and their role in reconfiguring contemporary capitalism. He also serves as a council member of Society of Social Studies of Science (4S) and Sci-Tech Asia research network. ',
       time: '11am - 12pm EDT',
       location: 'Online',
-      videoUrl: '',
+      videoUrl: 'https://www.youtube.com/watch?v=X_oDqUZf0zQ&list=PLZ5Qg5euYTRk&index=4',
     },
   },
   {
@@ -110,7 +110,7 @@ export const lectures: Lecture[] = [
       bio: 'Mayshu (Meixu) Zhan is a PhD candidate in the Program in Modern Thought and Literature at Stanford University, with minors in Computer Science and Communication, and a Graduate Certificate in Science, Technology, and Society. Her research bridges digital game studies, gender studies, and Chinese cultural studies. Through community-driven methods, she examines how gender and power operate in digital culture, with particular attention to algorithmic bias and platform governance. As an amateur game designer, she uses critical design and interactive media to explore themes such as reproductive rights and gun violence. Her work has appeared in Game Studies, ROMchip, and Platypus and is forthcoming in Feminist Media Studies and Asian Popular Culture and the Gothic (Routledge Advances in Popular Culture Studies series)',
       time: '1pm - 2pm EST, 10am - 11am PDT',
       location: 'Online',
-      videoUrl: '',
+      videoUrl: 'https://www.youtube.com/watch?v=0tPPR9fIgpg&list=PLZ5Qg5euYTRk&index=2',
     },
   },
   {
@@ -128,7 +128,7 @@ export const lectures: Lecture[] = [
       bio: 'Dino Ge Zhang is an Associate Professor in digital culture at the University of Bergen. His research focuses on socio-technics, aesthetics, and affective ecologies of the Sinophone internet. He is the founding editor of the Bureau of Low Theory, a web database dedicated to internet culture and underground theory from China. More of his work can be found at his website: zdi.no',
       time: '11am - 12pm EST, 5pm - 6pm CET',
       location: 'Online',
-      videoUrl: '',
+      videoUrl: 'https://www.youtube.com/watch?v=y6J6Tq0ov7I&list=PLZ5Qg5euYTRk&index=3',
     },
   },
   {
@@ -139,10 +139,12 @@ export const lectures: Lecture[] = [
     photo: rachaelPhoto,
     affiliation: 'Elias Ahuja Professor of Japanese and Game Studies at University of Delaware',
     detail: {
-      title: TITLE_TBA,
-      abstract: TBA,
-      bio: 'Rachael Hutchinson is the Elias Ahuja Professor of Japanese and Game Studies at the University of Delaware.',
-      time: TBA,
+      title:
+        'Coloniality in Games and Asia: from Cultural Representations to Material Histories',
+      abstract:
+        'This paper examines what videogames can contribute to our understanding of “Asia” as a multifaceted region, and how the historical specificities of its constituent parts might reshape the ways we study games. Taking Japan’s doubled colonial legacy—as an imperial power in Asia and a nation subjected to Western imperial pressures—as a starting point, I argue for a multidirectional approach to the analysis of coloniality in videogames. I will first examine examples of samurai imagery to explore how cultural symbols are negotiated across genres, production contexts, and international markets. Case studies of Rise of the Rōnin and Nioh extend this discussion to player embodiment, examining how game mechanics can obscure or foreground colonial ideologies and generate different experiences for players situated in different historical and cultural contexts. Moving from cultural representation to material histories, I then examine the divergent development of console RPGs in Japan and PC-based online roleplaying games in South Korea in light of postwar Korean restrictions on Japanese imports. These examples demonstrate that the global circulation of videogames cannot be divorced from the geopolitical circumstances of their production and reception, while highlighting the importance of bringing Asian scholarship into international game studies.',
+      bio: 'Rachael Hutchinson is Professor of Japanese and Game Studies at the University of Delaware. Her game analysis appears in the journals Game Studies, Games and Culture, Loading…, Japanese Studies, and Replaying Japan, and in the books Gaming Representation: Race, Gender and Sexuality in Video Game Studies (Malkowski & Russworm, 2017) and Made in Asia/America: Why Video Games Were Never (Really) About Us (Fickle & Patterson, 2024), among others. She authored Japanese Culture through Videogames (Routledge 2019), edited The Handbook of Japanese Games and Gameplay (Amsterdam, 2025) and co-edited Japanese Role-Playing Games: Genre, Representation and Liminality in the JRPG (with Jérémie Pelletier-Gagnon, Lexington 2022).',
+      time: '11:00am – 12:00pm EST',
       location: 'Online',
       videoUrl: '',
     },
@@ -156,8 +158,14 @@ export const lectures: Lecture[] = [
     affiliation:
       'Historian in the Astral Sciences in Trans-Regional Asia (ASTRA) research group at the Max Planck Institute for the History of Science (MPIWG)',
     detail: {
-      title: TITLE_TBA,
-      abstract: TBA,
+      title: 'The Cycle of Replay: Games, Mechanics, and Spiritual Liberation',
+      abstract: `The earliest ludic models were models of cosmos and spirit. Most were abstract in nature and relied solely on the external attribution of meaning to components and mechanics. Only much later did games become more clearly representational and thematic. Pieces became figural, boards became diagrams, squares became inscribed. This opened up a wealth of new possibilities for simulation and narrative which are still being explored today.
+
+A particularly rich example is found in an early modern family of religious promotion games. They use a combination of textual, visual, and ludic elements to model cosmographies and spiritual trajectories. By stripping players of any choice other than that of play itself, the games transfer agency from the realm of the mechanical to the realm of the interpretational. This allows for a level of immersion and reflection rarely found in other games from the period.
+
+The lecture investigates two types of religious promotion games represented by the 17th-century Chinese game xuanfo tu (Table of Buddha Selection) and the 18th-century Indian game gyan chaupar (Game of Knowledge). It analyzes the structure of the games and discusses the interplay between design elements, with special emphasis on the cyclical nature of gameplay and the narrative space it generates.
+
+In a final twist to the story, the findings are compared to the 15th-century Italian promotion game gioco dell’oca (Game of the Goose) based on a linear concept of time and spiritual growth. What sets the games apart, it turns out, is not so much words and images as mechanics.`,
       bio: 'Jacob Schmidt-Madsen is a historian in the Astral Sciences in Trans-Regional Asia (ASTRA) research group at the Max Planck Institute for the History of Science (MPIWG).',
       time: TBA,
       location: 'Online',
